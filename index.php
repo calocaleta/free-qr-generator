@@ -56,7 +56,7 @@ if (!isset($_SESSION['csrf_token'])) {
 
         <main class="main-content">
             <div class="generator-section">
-                <div class="tabs">
+                <div class="tabs" id="tabs-section" style="display: none;">
                     <button class="tab-btn active" data-type="url">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
@@ -126,7 +126,7 @@ if (!isset($_SESSION['csrf_token'])) {
                     <div class="form-panel active" id="form-url">
                         <div class="form-group">
                             <label for="url-input">Website URL</label>
-                            <input type="url" id="url-input" placeholder="https://example.com" class="input-field">
+                            <input type="url" id="url-input" placeholder="https://example.com" class="input-field" autofocus>
                         </div>
                     </div>
 
@@ -267,7 +267,7 @@ if (!isset($_SESSION['csrf_token'])) {
                 </div>
 
                 <!-- Customization Section -->
-                <div class="customization-section">
+                <div class="customization-section" id="customization-section" style="display: none;">
                     <h3 class="section-title">Customization</h3>
                     <div class="customization-grid">
                         <div class="custom-group">
@@ -336,6 +336,14 @@ if (!isset($_SESSION['csrf_token'])) {
                         <rect x="3" y="14" width="7" height="7"/>
                     </svg>
                     Generate QR Code
+                </button>
+
+                <!-- Show More Options Button -->
+                <button type="button" class="btn-show-options" id="show-options-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                    Show more options
                 </button>
             </div>
 

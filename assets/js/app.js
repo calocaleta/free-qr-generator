@@ -16,6 +16,7 @@
         initializeLogoUpload();
         initializeGenerateButton();
         initializeDownloadButton();
+        initializeShowOptionsButton();
     });
 
     function initializeTabs() {
@@ -56,6 +57,36 @@
         const logoFilename = document.getElementById('logo-filename');
         logoInput.addEventListener('change', () => {
             logoFilename.textContent = (logoInput.files && logoInput.files[0]) ? logoInput.files[0].name : 'No file chosen';
+        });
+    }
+
+    function initializeShowOptionsButton() {
+        const showOptionsBtn = document.getElementById('show-options-btn');
+        const customizationSection = document.getElementById('customization-section');
+        const tabsSection = document.getElementById('tabs-section');
+        let isVisible = false;
+
+        showOptionsBtn.addEventListener('click', () => {
+            isVisible = !isVisible;
+            if (isVisible) {
+                customizationSection.style.display = 'block';
+                tabsSection.style.display = 'flex';
+                showOptionsBtn.innerHTML = `
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="transform: rotate(180deg);">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                    Hide options
+                `;
+            } else {
+                customizationSection.style.display = 'none';
+                tabsSection.style.display = 'none';
+                showOptionsBtn.innerHTML = `
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                    Show more options
+                `;
+            }
         });
     }
 
