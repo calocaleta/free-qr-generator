@@ -1,0 +1,41 @@
+# Composer
+/vendor/
+composer.phar
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temp files
+tmp/
+temp/
+*.tmp
+
+# Session files
+sessions/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Node (if used for tooling)
+node_modules/
+package-lock.json
+yarn.lock

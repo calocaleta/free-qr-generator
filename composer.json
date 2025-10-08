@@ -1,0 +1,15 @@
+{
+    "name": "qrgen/free-qr-generator",
+    "description": "Professional Free QR Code Generator - No Registration Required",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "endroid/qr-code": "^4.0",
+        "ext-gd": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "QRGenerator\\": "lib/"
+        }
+    }
+}
