@@ -17,6 +17,7 @@
         initializeGenerateButton();
         initializeDownloadButton();
         initializeShowOptionsButton();
+        initializeEnterKeyListener();
     });
 
     function initializeTabs() {
@@ -345,6 +346,21 @@
             reader.onload = () => resolve(reader.result);
             reader.onerror = reject;
             reader.readAsDataURL(file);
+        });
+    }
+
+    function initializeEnterKeyListener() {
+        // Listen for Enter key on all input fields and textareas
+        document.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                const target = e.target;
+                // Only trigger if the target is an input or textarea (but not batch textarea)
+                if ((target.tagName === 'INPUT' || (target.tagName === 'TEXTAREA' && target.id !== 'batch-input'))
+                    && !target.classList.contains('color-text')) {
+                    e.preventDefault();
+                    document.getElementById('generate-btn').click();
+                }
+            }
         });
     }
 

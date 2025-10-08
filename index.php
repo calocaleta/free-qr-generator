@@ -21,6 +21,7 @@ if (!isset($_SESSION['csrf_token'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Free professional QR code generator with advanced customization, multiple formats, and batch generation. No registration required.">
     <title>Free QR Code Generator | Professional & Unlimited</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,23 +32,11 @@ if (!isset($_SESSION['csrf_token'])) {
         <header class="header">
             <div class="logo">
                 <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="48" height="48" rx="10" fill="url(#qr-gradient)"/>
-                    <rect x="10" y="10" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
-                    <rect x="30" y="10" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
-                    <rect x="10" y="30" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
-                    <rect x="22" y="22" width="4" height="4" rx="0.75" fill="white" opacity="0.9"/>
-                    <rect x="30" y="30" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
-                    <rect x="22" y="10" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
-                    <rect x="10" y="22" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
-                    <rect x="34" y="22" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
-                    <rect x="22" y="34" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
-                    <defs>
-                        <linearGradient id="qr-gradient" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#0284c7"/>
-                            <stop offset="50%" stop-color="#2563eb"/>
-                            <stop offset="100%" stop-color="#7c3aed"/>
-                        </linearGradient>
-                    </defs>
+                    <rect width="48" height="48" rx="8" fill="var(--sky-500)"/>
+                    <rect x="8" y="8" width="14" height="14" rx="1" fill="white" stroke="white" stroke-width="1"/>
+                    <rect x="26" y="8" width="14" height="14" rx="1" fill="white" stroke="white" stroke-width="1"/>
+                    <rect x="26" y="26" width="14" height="14" rx="1" fill="white" stroke="white" stroke-width="1"/>
+                    <rect x="8" y="26" width="14" height="14" rx="1" fill="white" stroke="white" stroke-width="1"/>
                 </svg>
                 <h1>Free QR Generator</h1>
             </div>
@@ -385,12 +374,12 @@ if (!isset($_SESSION['csrf_token'])) {
                 <div class="footer-section">
                     <h4>Features</h4>
                     <ul>
-                        <li>✓ Unlimited QR codes</li>
-                        <li>✓ Multiple content types</li>
-                        <li>✓ High-resolution downloads</li>
-                        <li>✓ Custom colors & logos</li>
-                        <li>✓ Batch generation</li>
-                        <li>✓ Forever free</li>
+                        <li>Unlimited QR codes</li>
+                        <li>Multiple content types</li>
+                        <li>High-resolution downloads</li>
+                        <li>Custom colors & logos</li>
+                        <li>Batch generation</li>
+                        <li>Forever free</li>
                     </ul>
                 </div>
                 <div class="footer-section">
