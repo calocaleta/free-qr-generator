@@ -30,17 +30,22 @@ if (!isset($_SESSION['csrf_token'])) {
     <div class="container">
         <header class="header">
             <div class="logo">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="40" height="40" rx="8" fill="url(#gradient)"/>
-                    <path d="M10 10H16V16H10V10Z" fill="white"/>
-                    <path d="M24 10H30V16H24V10Z" fill="white"/>
-                    <path d="M10 24H16V30H10V24Z" fill="white"/>
-                    <path d="M20 20H24V24H20V20Z" fill="white"/>
-                    <path d="M26 26H30V30H26V26Z" fill="white"/>
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" rx="10" fill="url(#qr-gradient)"/>
+                    <rect x="10" y="10" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+                    <rect x="30" y="10" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+                    <rect x="10" y="30" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+                    <rect x="22" y="22" width="4" height="4" rx="0.75" fill="white" opacity="0.9"/>
+                    <rect x="30" y="30" width="8" height="8" rx="1.5" fill="white" opacity="0.95"/>
+                    <rect x="22" y="10" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
+                    <rect x="10" y="22" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
+                    <rect x="34" y="22" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
+                    <rect x="22" y="34" width="4" height="4" rx="0.75" fill="white" opacity="0.85"/>
                     <defs>
-                        <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#667eea"/>
-                            <stop offset="1" stop-color="#764ba2"/>
+                        <linearGradient id="qr-gradient" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#0284c7"/>
+                            <stop offset="50%" stop-color="#2563eb"/>
+                            <stop offset="100%" stop-color="#7c3aed"/>
                         </linearGradient>
                     </defs>
                 </svg>
